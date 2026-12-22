@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ตัวคำนวณเงินออมรายสัปดาห์</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>เงินออมรวมรายสัปดาห์</h1>
+    <p class="formula">สูตร: เงินออมรวม = เงินต่อสัปดาห์ × สัปดาห์</p>
+
+    <div class="field">
+      <label for="weeklyAmount">เงินต่อสัปดาห์ (บาท)</label>
+      <input id="weeklyAmount" type="number" min="0" step="any" placeholder="เช่น 200" />
+    </div>
+
+    <div class="field">
+      <label for="weeksCount">จำนวนสัปดาห์</label>
+      <input id="weeksCount" type="number" min="0" step="1" placeholder="เช่น 12" />
+    </div>
+
+    <button id="calcBtn" type="button">คำนวณเงินออมรวม</button>
+
+    <section class="result-card" aria-live="polite">
+      <span>เงินออมรวมทั้งหมด</span>
+      <strong id="totalSavings">0 บาท</strong>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

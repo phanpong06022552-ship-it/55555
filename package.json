@@ -1,0 +1,17 @@
+{
+  "name": "weekly-savings-app",
+  "version": "1.0.0",
+  "description": "คำนวณเงินออมรวม = เงินต่อสัปดาห์ x จำนวนสัปดาห์",
+  "scripts": {
+    "cap:add:android": "npx cap add android",
+    "cap:sync": "npx cap sync android",
+    "build:android": "npx cap add android && npx cap sync android"
+  },
+  "dependencies": {
+    "@capacitor/core": "^6.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.0.0",
+    "@capacitor/android": "^6.0.0"
+  }
+}

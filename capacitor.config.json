@@ -1,0 +1,6 @@
+{
+  "appId": "com.example.weeklysavings",
+  "appName": "WeeklySavings",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
